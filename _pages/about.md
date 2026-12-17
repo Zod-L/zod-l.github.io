@@ -8,8 +8,8 @@ subtitle: Ph.D. Student in 3D Computer Vision at Stevens Institute of Technology
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image: avatar/avatar_processed.png
+  image_circular: true # crops the image to make it circular
   more_info: >
     <p>Stevens Institute of Technology</p>
     <p>Email: yli381@stevens.ed</p>
