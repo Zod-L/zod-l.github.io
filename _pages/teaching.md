@@ -2,14 +2,21 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Teaching experience and courses supported.
 nav: true
 nav_order: 4
-calendar: true
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Teaching Experience
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+### Teaching Assistant — 3D Computer Vision
 
-{% include courses.liquid %}
+**Stevens Institute of Technology · 2026**
+
+I served as a Teaching Assistant for the 3D Computer Vision course.
+
+### Teaching Assistant — Computer Graphics
+
+**Northwestern University · 2024**
+
+I served as a Teaching Assistant for the Computer Graphics course.
